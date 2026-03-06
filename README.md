@@ -12,10 +12,16 @@
 * [Keep a changelog](keepachangelog.com)
 * [Release notes yml spec](https://github.com/release-notes/release-notes-spec)
 
+## Hosted Tools & Services
+
+* [Changelog.dev](https://changelog-dev-production.up.railway.app/) - AI-powered hosted changelog pages for SaaS products. Beautiful, public-facing release notes your users actually read.
+* [Headway](https://headwayapp.co/) - Simple changelog for SaaS companies.
+* [Beamer](https://www.getbeamer.com/) - In-app changelog and announcements widget.
+* [Changefeed](https://changefeed.app/) - Beautiful changelogs for your users.
+
 ---
 
 ### LICENSE
 
 The files in this archive are released under MIT license.
 You can find a copy of this license in [LICENSE](LICENSE).
-
